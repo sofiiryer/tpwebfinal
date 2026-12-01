@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La isla a mediodía</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+  <header id="inicio">
+
+    <nav class="navbar navbar-expand-md">
+      <div class="container">
+
+        <a class="navbar-brand" href="#inicio">La isla a mediodía</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proyecto">Proyecto</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+            <li class="nav-item"><a class="nav-link" href="#videojuego">Videojuego</a></li>
+            <li class="nav-item"><a class="nav-link" href="#integrantes">Integrantes</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <div class="portada text-center">
+
+      <p>Inspirado en el cuento de Julio Cortázar</p>
+
+      <h1>La isla a mediodía</h1>
+
+      <h2>Desafío en las alturas</h2>
+
+      <div class="adorno">──── ✧ ────</div>
+
+      <a href="#videojuego" class="btn boton-jugar">Jugar ahora ›</a>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section id="proyecto" class="container py-5">
+
+      <div class="row align-items-center g-5">
+
+        <div class="col-12 col-md-5">
+          <img src="img/marini.png" class="img-fluid foto-proyecto" alt="Marini contemplando el mar">
+        </div>
+
+        <article class="col-12 col-md-7">
+
+          <h2>Sobre el proyecto</h2>
+
+          <p>Nuestro proyecto está inspirado en el cuento La isla a mediodía, de Julio Cortázar, que narra la historia de Marini, un auxiliar de vuelo fascinado por una isla que observa durante sus viajes.</p>
+
+          <p>A partir de esta historia, desarrollamos una experiencia interactiva en la que el usuario debe ayudar a Marini a llegar a la cima del acantilado, esquivando las rocas que caen durante su recorrido.</p>
+
+          <div class="adorno text-center">──── ✧ ────</div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section id="proceso" class="container text-center py-5">
+
+      <h2>Proceso de producción</h2>
+
+      <p>Para desarrollar nuestro videojuego, partimos de la historia trabajando con una estética inspirada en los años 70, utilizando colores cálidos, escenarios naturales y elementos que acompañan la narrativa.</p>
+
+      <p>Utilizamos p5.js y programación orientada a objetos para desarrollar las mecánicas del juego, incorporando imágenes, sonidos, movimientos, colisiones y diferentes pantallas.</p>
+
+      <div class="adorno">──── ✧ ────</div>
+
+    </section>
+
+    <section id="galeria" class="container text-center pb-5">
+
+      <h2>El universo de Marini</h2>
+
+      <div id="carrusel" class="carousel slide">
+
+        <div class="carousel-indicators">
+
+          <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+
+          <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+
+          <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="img/libro.png" class="d-block w-100" alt="Diario de viaje y objetos antiguos">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/avion.png" class="d-block w-100" alt="Vista del paisaje desde el avión">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/acantilado.png" class="d-block w-100" alt="Paisaje del acantilado mediterráneo">
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+
+      </div>
+
+    </section>
+
+    <section id="videojuego" class="text-center py-5">
+
+      <div class="container">
+
+        <h2>El videojuego</h2>
+
+        <p>Ayudá a Marini a llegar a la cima esquivando las rocas.</p>
+
+        <div class="contenedor-juego">
+
+          <iframe src="p5/index.html"
+            class="d-block mx-auto"
+            width="800"
+            height="400"
+            title="Desafío en las alturas">
+          </iframe>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="integrantes" class="container text-center py-5">
+
+      <h2>Integrantes</h2>
+
+      <div class="row g-4">
+
+        <article class="col-12 col-md-6">
+
+          <div class="card tarjeta p-4">
+            <div class="brujula">✧</div>
+            <h3>Sofía Rayer</h3>
+          </div>
+
+        </article>
+
+        <article class="col-12 col-md-6">
+
+          <div class="card tarjeta p-4">
+            <div class="brujula">✧</div>
+            <h3>Rocío Montero</h3>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="text-center py-4">
+
+    <p>Trabajo Práctico Final</p>
+
+    <p>Programación para medios interactivos<br>
+      orientada a las tecnologías web</p>
+
+    <a href="#inicio">Volver al inicio ↑</a>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
